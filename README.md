@@ -80,15 +80,21 @@ Open http://localhost:5173
 - [Architecture Overview](docs/architecture.md)
 - [Character System](docs/character-system.md)
 - [Districts & Map](docs/districts.md)
-- [Input & Controls](docs/input-system.md)
-- [Needs & Activities](docs/needs-and-activities.md)
 - [Ads System](docs/ads-system.md)
-- [Design Skills](docs/design-skills.md)
 - [Roadmap](docs/roadmap.md)
+- [Licensing & Contributions](docs/licensing.md)
+- [Third-Party Notices](THIRD_PARTY_NOTICES.md)
+- [Security Policy](SECURITY.md)
 
 ## License
 
-MIT
+The source code in this repository is licensed under the [MIT License](LICENSE).
+The project name and brand assets remain subject to the repository's
+[licensing policy](docs/licensing.md).
+
+When contributing, you agree to license your contribution under MIT and confirm
+that you have the right to contribute it. See [CONTRIBUTING.md](CONTRIBUTING.md)
+for the contribution and compliance process.
 
 ## 
 

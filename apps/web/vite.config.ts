@@ -1,7 +1,24 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import path from 'node:path';
+import { copyFileSync, mkdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '../..');
+
+const licenseNoticePlugin = {
+  name: 'game-of-mboa-license-notices',
+  closeBundle() {
+    const dist = path.resolve(__dirname, 'dist');
+    mkdirSync(dist, { recursive: true });
+    for (const file of ['LICENSE', 'NOTICE', 'THIRD_PARTY_NOTICES.md']) {
+      copyFileSync(path.resolve(repoRoot, file), path.resolve(dist, file));
+    }
+  },
+};
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), licenseNoticePlugin],
   server: { port: 3000 },
 });
