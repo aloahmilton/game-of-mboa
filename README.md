@@ -90,7 +90,7 @@ Open http://localhost:5173
 
 MIT
 
-## Made with ❤️ for Cameroon
+## 
 
 Mboa = Home.  
 This is our digital home.
